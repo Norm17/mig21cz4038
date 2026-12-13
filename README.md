@@ -2,11 +2,10 @@
 These pages document the project to turn my MiG-21MF into a DCS flight simulator.
 
 More information can be found at:
-GitHub Wiki: https://github.com/Norm17/mig21cz4038/wiki
+- GitHub Wiki: https://github.com/Norm17/mig21cz4038/wiki
+- Website: https://mig21cz4038.com
+- YouTube Channel: https://www.youtube.com/channel/UCJ-0u9U3eS8GeryMf8HlGPw
 
-Website: https://mig21cz4038.com
-
-YouTube Channel: https://www.youtube.com/channel/UCJ-0u9U3eS8GeryMf8HlGPw
 
 ## Project Objectives
 
