@@ -1,6 +1,11 @@
 # MiG-21MF CZ 4038 Project 
 These pages document the project to turn my MiG-21MF into a DCS flight simulator.
 
+More information can be found at:
+GitHub Wiki: https://github.com/Norm17/mig21cz4038/wiki
+Website: !(mig21cz4038)(https://mig21cz4038.com)
+YouTube Channel: 
+
 ## Project Objectives
 
 - To design and built a MiG-21MF simulator based on a real plane.
