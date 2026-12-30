@@ -9,18 +9,16 @@ More information can be found at:
 
 ## Project Objectives
 
-- To design and built a MiG-21MF simulator based on a real plane.
-- To make functional the hydraulics for the air brakes, the nose cone and possibly the front	landing gear.
-- To have the engine spin by using the starter motor.
-- To understand the workings of the flight computer.
+- To design and built a MiG-21MF simulator using CZ4038.
 - To make the radios operational.
-- To display the inner workings	of the MiG-21 airframe.
-- To have some signage describing the plane to guests.
-- To document various aspects	of the MiG on-line.
-- To document various aspects	of the project on-line.
-- To make a home simpit for DCS.
-- To make a home simpit for MSFS.
-
+- To make functional the hydraulics for the air brakes, the nose cone, and the front landing gear.
+- To have the engine spin by using the starter motor.
+- To understand the workings of the flight computers.
+- To display the inner workings of the MiG-21 fuselage.
+- To document online various aspects of the project.
+- To have onsite signage describing the plane to guests.
+- To make a home simpit for the DCS MiG-21bis module.
+- To create a “cool looking” hanger in which to fly CZ4038.
 
 # Center View
 ![Center](../assets/Overview_Center.jpeg)
